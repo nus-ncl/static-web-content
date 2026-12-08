@@ -48,30 +48,7 @@
                 </thead>
                 <tr BGCOLOR="#fff">
                   <th BGCOLOR="#E0E0E0">
-                    <h5><strong>VM(m1.small)</strong></h5>
-                  </th>
-                  <td>
-                    <div align="center">1</div>
-                  </td>
-                  <td>
-                    <div align="center">2</div>
-                  </td>
-                  <td>
-                    <div align="center">40</div>
-                  </td>
-                  <td>
-                    <div align="center">0</div>
-                  </td>
-                  <td>
-                    <div align="center">0</div>
-                  </td>
-                  <td>
-                    <div align="center"><strong>0.3</strong></div>
-                  </td>
-                </tr>
-                <tr BGCOLOR="#fff">
-                  <th BGCOLOR="#E0E0E0">
-                    <h5><strong>VM(m1.medium)</strong></h5>
+                    <h5><strong>VM(medium)</strong></h5>
                   </th>
                   <td>
                     <div align="center">2</div>
@@ -89,12 +66,12 @@
                     <div align="center">0</div>
                   </td>
                   <td>
-                    <div align="center"><strong>0.58</strong></div>
+                    <div align="center"><strong>1.16</strong></div>
                   </td>
                 </tr>
                 <tr BGCOLOR="#fff">
                   <th BGCOLOR="#E0E0E0">
-                    <h5><strong>VM(m1.large)</strong></h5>
+                    <h5><strong>VM(large)</strong></h5>
                   </th>
                   <td>
                     <div align="center">4</div>
@@ -112,18 +89,18 @@
                     <div align="center">0</div>
                   </td>
                   <td>
-                    <div align="center"><strong>1.11</strong></div>
+                    <div align="center"><strong>2.22</strong></div>
                   </td>
                 </tr>
                 <tr BGCOLOR="#fff">
                   <th BGCOLOR="#E0E0E0">
-                    <h5><strong>VM(m1.xlarge)</strong></h5>
+                    <h5><strong>VM(xlarge)</strong></h5>
                   </th>
                   <td>
                     <div align="center">8</div>
                   </td>
                   <td>
-                    <div align="center">12</div>
+                    <div align="center">16</div>
                   </td>
                   <td>
                     <div align="center">120</div>
@@ -135,7 +112,7 @@
                     <div align="center">0</div>
                   </td>
                   <td>
-                    <div align="center"><strong>1.95</strong></div>
+                    <div align="center"><strong>3.9</strong></div>
                   </td>
                 </tr>
               </table>

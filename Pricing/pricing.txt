@@ -174,7 +174,7 @@
                     <div align="center">Dual Port 1GB Ethernet</div>
                   </td>
                   <td>
-                    <div align="center"><strong>10</strong></div>
+                    <div align="center"><strong>13</strong></div>
                   </td>
                 </tr>
               </table>

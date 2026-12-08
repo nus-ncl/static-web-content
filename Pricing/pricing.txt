@@ -50,12 +50,6 @@
                     <div align="center">60</div>
                   </td>
                   <td>
-                    <div align="center">0</div>
-                  </td>
-                  <td>
-                    <div align="center">0</div>
-                  </td>
-                  <td>
                     <div align="center"><strong>1.16</strong></div>
                   </td>
                 </tr>
@@ -73,12 +67,6 @@
                     <div align="center">80</div>
                   </td>
                   <td>
-                    <div align="center">0</div>
-                  </td>
-                  <td>
-                    <div align="center">0</div>
-                  </td>
-                  <td>
                     <div align="center"><strong>2.22</strong></div>
                   </td>
                 </tr>
@@ -94,12 +82,6 @@
                   </td>
                   <td>
                     <div align="center">120</div>
-                  </td>
-                  <td>
-                    <div align="center">0</div>
-                  </td>
-                  <td>
-                    <div align="center">0</div>
                   </td>
                   <td>
                     <div align="center"><strong>3.9</strong></div>
